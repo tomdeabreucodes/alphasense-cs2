@@ -54,7 +54,6 @@ Starting with the most impactful.
    - There was no evidence in the script of logic related to citations
    - I would require example markdown to create test cases with and explore further
 
-## Next steps
+## Prevention
 
-- If the customer came back confirming that the issue persisted, or a new one had cropped up, I would probe for more details, requesting the information outlined in [this section](https://developer.alpha-sense.com/agent-api/troubleshooting#getting-help) of the docs
-- I would also consider the [debugging checklist](https://developer.alpha-sense.com/agent-api/troubleshooting#debug-checklist), and potentially requesting snippets of their client to verify the logic not covered by the integration
+- I would consider adding a docs entry in the [GenSearch Issues](https://developer.alpha-sense.com/agent-api/troubleshooting#gensearch-issues) section of the troubleshooting page. There are already multiple references to issues relating to checking the progress value, so this would be a natural opportunity to highlight the error to the user and prevent a future ticket of this nature.
