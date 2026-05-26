@@ -57,3 +57,4 @@ Starting with the most impactful.
 ## Prevention
 
 - I would consider adding a docs entry in the [GenSearch Issues](https://developer.alpha-sense.com/agent-api/troubleshooting#gensearch-issues) section of the troubleshooting page. There are already multiple references to issues relating to checking the progress value, so this would be a natural opportunity to highlight the error to the user and prevent a future ticket of this nature.
+> **Polling loop never exits** - progress reaches exactly 1.0 on completion. Exit when progress >= 1.0; a > 1.0 check will never match and the loop will run until timeout.

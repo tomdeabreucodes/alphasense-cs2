@@ -3,7 +3,7 @@ class AlphaSenseClient:
         self.client = None
 
     def authenticate(self):
-        self.client = AlphaSenseClient()
+        pass
 
     def start_search(self, prompt):
         return "123abc"

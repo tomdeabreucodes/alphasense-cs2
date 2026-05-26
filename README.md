@@ -8,4 +8,4 @@ This repository contains all of the deliverables for my Case Study 2 submission,
     - `client.py`
 - `RESPONSE.md`: the draft response I would send to this customer
 - `RUNBOOK.md`: an internal runbook I would contribute to assist future supporters to efficiently resolve this shape of issue
-- `TRIAGE.md`: a triage report detailing 
+- `TRIAGE.md`: a triage report detailing my thought process and diagnosis of the core issue

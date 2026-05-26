@@ -1,4 +1,4 @@
-I'm sorry to hear your workflow has stopped working.
+I'm sorry to hear your workflow has stopped working. I'll be working with you to get you back up and running as quickly as possible.
 
 Having reviewed the code snippet shared, I suspect the issue is with this condition:
 ```
@@ -12,7 +12,7 @@ I reproduced this issue locally and was able to successfully generate responses 
 if result.progress >= 1.0:
 ```
 
-Please could you update the condition and retry your script. Let me know if the issue persists, or if you run into any other problems and I will be happy to assist.
+Please could you update the condition and retry your script. Let me know if the issue persists, or if there are any other problems you are actively facing and I will be happy to assist.
 
 Best,
 Tom
